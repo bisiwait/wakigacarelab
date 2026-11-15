@@ -1,0 +1,94 @@
+/* ワキガ対策ラボ 共通CSS（design-mock準拠 / ティール #0d9488） */
+:root{
+  --teal:#0d9488; --teal-dark:#0f766e; --ink:#1f2937; --sub:#6b7280;
+  --bg:#ffffff; --soft:#f6faf9; --line:#e5e7eb; --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+img{max-width:100%;height:auto}
+
+/* header */
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:20px;letter-spacing:.02em}
+.logo span{color:var(--teal)}
+nav{display:flex;gap:28px;font-size:14px;color:var(--sub)}
+nav a:hover{color:var(--teal)}
+@media(max-width:640px){nav{display:none}}
+
+/* hero (top page) */
+.hero{background:linear-gradient(135deg,#f0fdfa 0%,#ecfdf5 55%,#f6faf9 100%);padding:72px 0 64px}
+.hero h1{font-size:38px;line-height:1.4;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p{margin-top:16px;color:var(--sub);max-width:640px;font-size:16px}
+.chips{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+@media(max-width:640px){.hero{padding:48px 0 40px}.hero h1{font-size:28px}}
+
+/* sections (top page) */
+section{padding:56px 0 8px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.sec-head h2{font-size:22px;font-weight:800}
+
+/* featured (top page) */
+.featured{display:grid;grid-template-columns:1.1fr 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:0 4px 24px rgba(13,148,136,.06)}
+.featured .thumb{background:linear-gradient(135deg,#99f6e4,#5eead4 45%,#2dd4bf);min-height:240px;display:flex;align-items:flex-end;padding:20px;color:#fff;font-weight:700;font-size:14px}
+.featured .body{padding:28px}
+.tag{display:inline-block;background:#f0fdfa;color:var(--teal-dark);border:1px solid #ccfbf1;font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px;margin-bottom:12px}
+.featured h3{font-size:22px;line-height:1.5;font-weight:800}
+.featured p{margin-top:10px;color:var(--sub);font-size:14px}
+@media(max-width:760px){.featured{grid-template-columns:1fr}}
+
+/* card grid (top page) */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.card .thumb{height:120px;display:flex;align-items:flex-end;padding:12px 16px;color:#fff;font-size:12px;font-weight:700}
+.g1{background:linear-gradient(135deg,#5eead4,#14b8a6)} .g2{background:linear-gradient(135deg,#7dd3fc,#38bdf8)}
+.g3{background:linear-gradient(135deg,#fda4af,#fb7185)} .g4{background:linear-gradient(135deg,#fcd34d,#f59e0b)}
+.g5{background:linear-gradient(135deg,#a5b4fc,#818cf8)} .g6{background:linear-gradient(135deg,#86efac,#22c55e)}
+.card .body{padding:16px 18px 20px}
+.card h3{font-size:16px;line-height:1.55;font-weight:700}
+.card p{margin-top:6px;font-size:13px;color:var(--sub)}
+.meta{margin-top:10px;font-size:12px;color:#9ca3af}
+
+/* about boxes (top page) */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.about .box{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:#fff}
+.about h3{font-size:16px;font-weight:800;margin-bottom:8px}
+.about p{font-size:14px;color:var(--sub)}
+
+/* footer */
+footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--sub);font-size:13px}
+.footer-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.footer-in a{color:var(--teal)}
+
+/* ===== article pages ===== */
+.article{max-width:760px;margin:0 auto;padding:40px 0 8px}
+.article h1{font-size:30px;line-height:1.5;font-weight:800}
+@media(max-width:640px){.article h1{font-size:24px}.article{padding-top:28px}}
+.article .meta{margin:10px 0 24px}
+.article h2{font-size:24px;font-weight:800;line-height:1.5;margin:40px 0 14px;padding-left:14px;border-left:5px solid var(--teal)}
+.article h3{font-size:19px;font-weight:800;margin:30px 0 10px;border-bottom:2px solid #ccfbf1;padding-bottom:6px}
+.article p{margin:12px 0;font-size:16px}
+.article ul,.article ol{margin:12px 0 12px 1.4em}
+.article li{margin:6px 0}
+.article a{color:var(--teal);text-decoration:underline}
+.article img{border-radius:8px}
+
+/* tables: horizontal scroll on small screens */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0}
+.article table{border-collapse:collapse;font-size:14px;background:#fff;min-width:520px;width:100%}
+.article th{background:#f0fdfa;color:var(--teal-dark);text-align:left;padding:10px 14px;border:1px solid var(--line);white-space:nowrap}
+.article td{padding:10px 14px;border:1px solid var(--line);vertical-align:top}
+
+/* NOTE box は記事本文側のインラインスタイルで描画（クラス版は未使用のため削除済み） */
+
+.back{max-width:760px;margin:32px auto 0}
+.back a{color:var(--teal);font-size:14px}
